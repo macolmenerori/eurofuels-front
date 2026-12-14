@@ -24,7 +24,7 @@
     "@datadog/browser-rum": "^7.19.0",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
-    "@fontsource-variable/jetbrains-mono": "^5.3.0",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
     "@fontsource-variable/manrope": "^5.3.2",
     "@macolmenerori/component-library": "^1.6.0",
     "@mui/icons-material": "^9.6.0",
